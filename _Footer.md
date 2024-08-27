@@ -1,1 +1,0 @@
-https://github.com/hypermail-project/hypermail.wiki.git
